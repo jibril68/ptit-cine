@@ -1,0 +1,225 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Smooch+Sans:wght@100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0e0101;
+    margin: 0;
+    color: #e8e2d0;
+    font-family: 'Inter', sans-serif;
+}
+
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #9c8a5c;
+    outline-offset: 3px;
+}
+
+
+
+
+
+
+.entete {
+    width: 100%;
+    min-height: 4rem;
+    background-color: #9c8a5c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 16px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.logo {
+    height: 3.5rem;
+    width: auto;
+}
+
+.droite {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.droite button,
+.droite a {
+    background: none;
+    border: none;
+    padding: 6px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.droite button:hover,
+.droite a:hover {
+    background: rgba(0, 0, 0, 0.15);
+}
+
+.loupe {
+    height: 1.8rem;
+    width: auto;
+}
+
+.menu_deroulant {
+    height: 1.8rem;
+    width: auto;
+}
+
+
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 2rem 16px;
+    gap: 0.5rem;
+    color: rgb(173, 163, 107);
+    text-align: center;
+}
+
+#titre-film {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.3rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: #9c8a5c;
+    margin: 0 0 1rem;
+}
+
+#affiche-film {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+    margin-bottom: 1rem;
+}
+
+#genre-film,
+#annee-film,
+#date-film {
+    font-family: 'Smooch Sans', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+#genre-film {
+    color: #9c8a5c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#annee-film,
+#date-film {
+    color: rgb(173, 163, 107);
+}
+
+#note-film {
+    font-family: 'Smooch Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    background-color: #9c8a5c;
+    color: #0e0101;
+    padding: 4px 18px;
+    border-radius: 20px;
+    margin: 0.5rem 0;
+}
+
+#resume-film {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: #e8e2d0;
+    text-align: left;
+    margin: 1rem 0;
+}
+
+#acteurs {
+    font-family: 'Smooch Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: rgb(173, 163, 107);
+    margin: 0;
+}
+
+
+
+
+
+.pied_page {
+    margin-top: 40px;
+    padding: 30px 16px 20px;
+    background-color: #1a0d0d;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.footer_marque {
+    margin: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #9c8a5c;
+}
+
+.footer_navigation {
+    display: flex;
+    gap: 20px;
+}
+
+.footer_navigation a {
+    color: #E8D8C3;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer_navigation a:hover {
+    color: #9c8a5c;
+    text-decoration: underline;
+}
+
+.footer_copyright {
+    margin: 0;
+    font-size: 12px;
+    color: #a89f88;
+}
+
+
+
+
+
+
+@media (min-width: 768px) {
+
+    #titre-film {
+        font-size: 3rem;
+    }
+
+    #affiche-film {
+        width: 250px;
+    }
+
+    .pied_page {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 30px 40px;
+    }
+}
