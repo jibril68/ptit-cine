@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>recherche</title>
+    <link rel="stylesheet" href="search.css">
+</head>
+<body>
+    <header class="entete">
+        <div class="gauche">
+            <a href="index.html">
+                <img src="cinochelogo.png" alt="Logo Ciné’Village" class="logo">
+            </a>
+        </div>
+
+        <div class="droite">
+            <button id="bouton_menu" aria-label="Ouvrir le menu">
+                <img class="menu_deroulant" src="bars-solid (3).png" alt="">
+            </button>
+
+            <a href="search.html">
+                <img class="loupe" src="magnifying-glass-solid (2).png" alt="Rechercher un film">
+            </a>
+        </div>
+
+        <nav id="menu_navigation">
+            <a href="index.html">Accueil</a>
+            <a href="search.html">Rechercher un film</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <h1 id="bienvenue">Quel film cherchez-vous ?</h1>
+        
+        <input type="text" id="recherche" placeholder="entrez au moins trois lettres svp">
+       
+
+        <div id="resultat_recherche">
+
+        </div>
+
+        <div>
+            <button id="plus_resultat">plus de films</button>
+        </div>
+    </main>
+
+    <footer class="pied_page">
+        <p class="footer_marque">p'tit ciné</p>
+
+        <nav class="footer_navigation" aria-label="Liens du pied de page">
+            <a href="index.html">Accueil</a>
+            <a href="search.html">Rechercher un film</a>
+        </nav>
+
+        <p class="footer_copyright">© 2026 p'tit ciné · Données fournies par OMDb</p>
+    </footer>
+    
+    
+    <script src="search.js"></script>
+</body>
+</html>
